@@ -1,8 +1,6 @@
-# KisanBazar
+# Kisan-sathi
 
-**KisanBazar** is a full-stack web application developed during a hackathon to bridge the gap between farmers and consumers. It enables farmers to showcase their produce, connect with buyers, and build trust — all in one platform.
-
-🚀 **Winner of the Full Stack Web Development Hackathon** at the University of South Asia — built by Team Terminator 🏆
+**Kisan-sathi** is a full-stack web application developed during a hackathon to bridge the gap between farmers and consumers. It enables farmers to showcase their produce, connect with buyers, and build trust — all in one platform.
 
 ---
 
@@ -10,7 +8,7 @@
 
 **Build a full-stack web application that connects farmers and consumers.**
 
-We responded with **KisanBazar** — a modern, scalable agri-tech solution empowering both farmers and consumers.
+We responded with **Kisan-sathi** — a modern, scalable agri-tech solution empowering both farmers and consumers.
 
 ---
 
@@ -27,7 +25,7 @@ Farmers in many regions face major hurdles:
 
 ## ✅ Our Developed Solution
 
-**KisanBazar** directly addresses these issues by offering:
+**Kisan-sathi** directly addresses these issues by offering:
 
 - 🌾 **Farmer Profiles** — Showcase farm products, locations, and background
 - 🛒 **Consumer Dashboard** — Browse goods by category, farm
