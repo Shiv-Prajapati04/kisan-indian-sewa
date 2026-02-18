@@ -1,0 +1,53 @@
+[
+{
+    "isOrganic":true,
+    "name":"Tomato",
+    "category":{
+        "name":"Vegetables"
+    }
+},
+{
+    "isOrganic":true,
+    "name":"apple",
+    "category":{
+        "name":"fruits"
+    }
+},
+{
+    "isOrganic":true,
+    "name":"milk",
+    "category":{
+        "name":"Dairy"
+    }
+},
+{
+    "isOrganic":true,
+    "name":"Wheat",
+    "category":{
+        "name":"Crops"
+    }
+},
+{
+    "isOrganic":true,
+    "name":"potato",
+    "category":{
+        "name":"Vegetables"
+    }
+},
+{
+    "isOrganic":true,
+    "name":"sugarcane",
+    "category":{
+        "name":"fruits"
+    }
+},
+{
+    "isOrganic":true,
+    "name":"onion",
+    "category":{
+        "name":"Vegetables"
+    }
+}
+
+
+]
